@@ -1,0 +1,5 @@
+mode,clean_seconds,false_alarm_seconds,false_alarms_per_1000s,normal_runs,normal_runs_with_alarm_pct,normal_nav_err_mean_m,normal_nav_err_max_m
+rules,34518,0,0.0,100,0.0,0.791413562153473,3.025389723274735
+rules+kalman,34518,0,0.0,100,0.0,0.791413562153473,3.025389723274735
+rules+kalman-sensitive,34518,0,0.0,100,0.0,0.791413562153473,3.025389723274735
+rules+kalman+ml,34518,2,0.05794078451822238,100,1.0,0.7915368860779277,3.025389723274735

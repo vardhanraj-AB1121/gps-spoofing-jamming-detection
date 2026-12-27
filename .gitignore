@@ -1,0 +1,38 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- Virtual environments ----------
+venv/
+.venv/
+env/
+
+# ---------- Secrets (never commit the real HMAC key) ----------
+.env
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# ---------- Runtime output (re-created every time the detector runs) ----------
+data/live_log.csv
+
+# ---------- Large / licensed data (not redistributed) ----------
+# Raw GeoLife + Smartphone Decimeter files: download them yourself (see README)
+datasets/*
+!datasets/.gitkeep
+# Parsed track caches built by replay/build_cache.py
+cache/*
+!cache/.gitkeep
+*.pkl
+# 35 MB training matrix - rebuild with: python ml/generate_data.py
+data_ml/*.npz
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
